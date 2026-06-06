@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Фон иконки (безопасная зона 72x72 по центру) -->
+
+    <!-- Тело календаря -->
+    <path
+        android:fillColor="#1E88E5"
+        android:pathData="M27,36 Q27,32 31,32 L77,32 Q81,32 81,36 L81,80 Q81,84 77,84 L31,84 Q27,84 27,80 Z" />
+
+    <!-- Шапка календаря (тёмная) -->
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="M27,32 Q27,28 31,28 L77,28 Q81,28 81,32 L81,44 L27,44 Z" />
+
+    <!-- Ушки календаря -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,24 Q38,22 40,22 Q42,22 42,24 L42,32 Q42,34 40,34 Q38,34 38,32 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M66,24 Q66,22 68,22 Q70,22 70,24 L70,32 Q70,34 68,34 Q66,34 66,32 Z" />
+
+    <!-- Циферблат часов (белый круг) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,52 m-14,0 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0" />
+
+    <!-- Часовая стрелка -->
+    <path
+        android:strokeColor="#1E88E5"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,52 L54,46" />
+
+    <!-- Минутная стрелка -->
+    <path
+        android:strokeColor="#1E88E5"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M54,52 L60,55" />
+
+    <!-- Центр часов -->
+    <path
+        android:fillColor="#1E88E5"
+        android:pathData="M54,52 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0" />
+
+</vector>

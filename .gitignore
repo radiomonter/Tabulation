@@ -1,0 +1,22 @@
+# Build
+build/
+app/build/
+
+# Gradle
+.gradle/
+local.properties
+gradle.properties
+
+# Android Studio
+*.iml
+.idea/
+*.hprof
+
+# Секретные файлы — НЕ выкладывать!
+google-services.json
+*.jks
+*.keystore
+
+# OS
+.DS_Store
+Thumbs.db
